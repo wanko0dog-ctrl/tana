@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tana User Guide (English)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.75; max-width: 860px; margin: 2rem auto; padding: 0 1.2rem; color: #1f2328; }
+    h1, h2 { border-bottom: 1px solid #d0d7de; padding-bottom: 0.3rem; margin-top: 2rem; }
+    h3 { margin-top: 1.3rem; }
+    nav { margin-bottom: 1.5rem; display: flex; flex-wrap: wrap; gap: 1rem; }
+    code { background: #f6f8fa; padding: 0.15rem 0.35rem; border-radius: 4px; font-size: 0.92em; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+    th, td { border: 1px solid #d0d7de; padding: 0.5rem 0.7rem; text-align: left; }
+    th { background: #f6f8fa; }
+    .note { background: #f6f8fa; border: 1px solid #d0d7de; border-radius: 6px; padding: 0.9rem 1.1rem; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="./index.html">Home</a>
+    <a href="./guide-en.html">User Guide (English)</a>
+    <a href="./guide-ja.html">ユーザーガイド（日本語）</a>
+    <a href="./feedback.html">Feedback</a>
+    <a href="./privacy.html">Privacy Policy</a>
+  </nav>
+
+  <h1>tana User Guide</h1>
+  <p>tana is a Firefox extension that lets you organize open tabs, bookmarks, folders, and notes using a visual board and a companion sidebar.</p>
+
+  <h2>1. Getting Started</h2>
+  <ul>
+    <li><strong>Board</strong>: A workspace with open tabs in the left pane and a desktop-style canvas (bookmarks, folders, notes, and widgets) on the right.</li>
+    <li><strong>Sidebar</strong>: The same live tab list available in the Firefox sidebar while browsing. Click the Home button in the header to jump to the board.</li>
+  </ul>
+  <h3>Opening the Board</h3>
+  <ul>
+    <li>Click the <strong>tana</strong> icon on the Firefox toolbar.</li>
+    <li>Keyboard shortcut: <code>Alt + Shift + K</code> on Windows / Linux, or <code>Control + Shift + K</code> on macOS (customizable via Firefox Add-ons Manager › Manage Extension Shortcuts).</li>
+  </ul>
+
+  <h2>2. Board (Canvas) Basics</h2>
+  <p>Drag and drop any tab from the left pane onto the canvas to place it as a bookmark tile.</p>
+  <ul>
+    <li><strong>Pan</strong>: Drag empty space with the left mouse button, hold <code>Space</code> and drag, or scroll with a two-finger swipe / mouse wheel (<code>Shift + wheel</code> for horizontal scroll).</li>
+    <li><strong>Zoom</strong>: <code>Ctrl + wheel</code> or trackpad pinch-to-zoom.</li>
+    <li><strong>Minimap</strong>: Press <code>M</code> while the canvas is focused to toggle the minimap.</li>
+    <li><strong>Selection &amp; Marquee</strong>: Click to select, <code>Ctrl</code> (<code>Cmd</code> on macOS) + click to toggle, or right-drag on the canvas for marquee selection (hold <code>Shift</code> to add).</li>
+    <li><strong>Move &amp; Snap</strong>: Drag tiles freely, hold <code>Ctrl</code> (<code>Cmd</code> on macOS) while dragging to snap to nearby tiles, or nudge with arrow keys.</li>
+    <li><strong>Open Tiles</strong>: Double-click / <code>Enter</code> for active tab; middle-click or <code>Ctrl/Cmd + double-click</code> for background tab; <code>Shift + double-click</code> for a new window.</li>
+    <li><strong>Folders</strong>: Right-click the canvas › "New Folder", drag tiles into folders, double-click to open, and press <code>F2</code> to rename.</li>
+  </ul>
+
+  <h2>3. Spaces &amp; Wallpapers</h2>
+  <p>Use the top <strong>Space</strong> tab strip to switch between separate canvases for work, research, or personal projects.</p>
+  <ul>
+    <li><strong>Add &amp; Reorder</strong>: Click <code>+</code> to create a Space. Drag Space tabs or press <code>Ctrl/Cmd + Shift + ←/→</code> to reorder.</li>
+    <li><strong>Rename, Delete &amp; Restore</strong>: Double-click or press <code>F2</code> to rename. Right-click a tab to delete; right-click the <code>+</code> button to restore recently deleted Spaces.</li>
+    <li><strong>Wallpapers &amp; Veil</strong>: Right-click the canvas › "Wallpaper" to pick a built-in or custom image per Space, with framing controls and an adjustable veil for readability.</li>
+  </ul>
+
+  <h2>4. Left Pane (Open Tabs) &amp; Sidebar</h2>
+  <ul>
+    <li>Click a tab to focus, middle-click or use the close button to close, and click <code>+</code> to open a new tab (<code>Ctrl/Cmd + click</code> or middle-click for background).</li>
+    <li>Multi-select tabs with <code>Ctrl/Cmd + click</code>, <code>Shift + click</code>, or dragging on empty space.</li>
+    <li>Press <code>/</code> (or start typing) in the left pane to filter open tabs.</li>
+    <li>Supports Firefox tab groups (collapse, expand, rename) and tab snapshots from the bottom pill dock.</li>
+  </ul>
+
+  <h2>5. Widgets &amp; Floating Notes</h2>
+  <p>Right-click the canvas › "Widgets" to add tools directly to your board:</p>
+  <ul>
+    <li><strong>Web Search</strong>: Search with your preferred search engine right from the board or sidebar.</li>
+    <li><strong>Cross-Search</strong>: Search across open tabs, all Spaces, bookmarks, and folders at once.</li>
+    <li><strong>Floating Notes</strong>: Sticky notes with 6 color auras, auto-save, and shade (collapse) support.</li>
+  </ul>
+
+  <h2>6. Backup &amp; Firefox Bookmark Export</h2>
+  <p>Open the Settings panel (gear icon in the top-right) to protect or migrate your data:</p>
+  <ul>
+    <li><strong>JSON Backup</strong>: Export all Spaces, bookmarks, folders, notes, settings, and custom wallpapers into a single JSON file for backup or transfer to another PC.</li>
+    <li><strong>Export to Firefox Bookmarks (Non-destructive Merge)</strong>: Exports your Spaces and folders into a <code>tana</code> folder under Firefox's "Other Bookmarks". Existing bookmarks and folders are never deleted or overwritten—matching folders are merged and duplicate URLs are skipped. To perform a clean export, delete or rename the <code>tana</code> folder in Firefox Bookmarks first.</li>
+  </ul>
+
+  <h2>7. Keyboard Shortcuts</h2>
+  <table>
+    <thead>
+      <tr><th>Action</th><th>Windows / Linux</th><th>macOS</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Open Board</td><td><code>Alt + Shift + K</code></td><td><code>Control + Shift + K</code></td></tr>
+      <tr><td>Multi-select (toggle)</td><td><code>Ctrl + Click</code></td><td><code>Cmd + Click</code></td></tr>
+      <tr><td>Marquee Select (Canvas)</td><td>Right-drag (<code>Shift</code> to add)</td><td>Right-drag (<code>Shift</code> to add)</td></tr>
+      <tr><td>Marquee Select (Tab Pane)</td><td>Drag empty space (<code>Ctrl</code> to add)</td><td>Drag empty space (<code>Cmd</code> to add)</td></tr>
+      <tr><td>Undo / Redo</td><td><code>Ctrl + Z</code> / <code>Ctrl + Y</code></td><td><code>Cmd + Z</code> / <code>Cmd + Y</code></td></tr>
+      <tr><td>Select All</td><td><code>Ctrl + A</code></td><td><code>Cmd + A</code></td></tr>
+      <tr><td>Open in Background Tab</td><td><code>Ctrl + Double-click</code> / Middle-click</td><td><code>Cmd + Double-click</code> / Middle-click</td></tr>
+      <tr><td>Open in New Window</td><td><code>Shift + Double-click</code></td><td><code>Shift + Double-click</code></td></tr>
+      <tr><td>Zoom</td><td><code>Ctrl + Wheel</code> / Pinch</td><td><code>Ctrl + Wheel</code> / Pinch</td></tr>
+      <tr><td>Toggle Minimap</td><td><code>M</code></td><td><code>M</code></td></tr>
+      <tr><td>Rename Folder / Space</td><td><code>F2</code></td><td><code>F2</code></td></tr>
+      <tr><td>Reorder Spaces</td><td><code>Ctrl + Shift + ←/→</code></td><td><code>Cmd + Shift + ←/→</code></td></tr>
+      <tr><td>Delete Selected Tiles</td><td><code>Delete</code> / <code>Backspace</code></td><td><code>Delete</code> / <code>Backspace</code></td></tr>
+      <tr><td>Cancel / Clear Selection</td><td><code>Esc</code></td><td><code>Esc</code></td></tr>
+    </tbody>
+  </table>
+
+  <h2>8. Privacy</h2>
+  <div class="note">
+    All tana data (bookmarks, notes, wallpapers, and settings) is stored exclusively in your browser's local storage. No data is ever sent to external servers, and there is no analytics or tracking. See the <a href="./privacy.html">Privacy Policy</a> for details.
+  </div>
+</body>
+</html>

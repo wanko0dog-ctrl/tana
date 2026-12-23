@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tana ユーザーガイド（日本語）</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.75; max-width: 860px; margin: 2rem auto; padding: 0 1.2rem; color: #1f2328; }
+    h1, h2 { border-bottom: 1px solid #d0d7de; padding-bottom: 0.3rem; margin-top: 2rem; }
+    h3 { margin-top: 1.3rem; }
+    nav { margin-bottom: 1.5rem; display: flex; flex-wrap: wrap; gap: 1rem; }
+    code { background: #f6f8fa; padding: 0.15rem 0.35rem; border-radius: 4px; font-size: 0.92em; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+    th, td { border: 1px solid #d0d7de; padding: 0.5rem 0.7rem; text-align: left; }
+    th { background: #f6f8fa; }
+    .note { background: #f6f8fa; border: 1px solid #d0d7de; border-radius: 6px; padding: 0.9rem 1.1rem; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="./index.html">Home</a>
+    <a href="./guide-en.html">User Guide (English)</a>
+    <a href="./guide-ja.html">ユーザーガイド（日本語）</a>
+    <a href="./feedback.html">Feedback</a>
+    <a href="./privacy.html">Privacy Policy</a>
+  </nav>
+
+  <h1>tana ユーザーガイド</h1>
+  <p>tana（タナ）は、開いているタブとブックマークを「ボード」と「サイドバー」で快適に整理・操作できる Firefox 拡張機能です。</p>
+
+  <h2>1. はじめに</h2>
+  <ul>
+    <li><strong>ボード</strong>: 左ペインに「開いているタブ」、右ペインにデスクトップ風の「キャンバス（ブックマーク・フォルダ・メモ・ウィジェット）」を備えた作業スペースです。</li>
+    <li><strong>サイドバー</strong>: ボードの左ペインと同じタブ一覧を、通常の Web 閲覧中も Firefox のサイドバーから使えます。見出しのホームボタンからボードへ移動できます。</li>
+  </ul>
+  <h3>ボードを開く</h3>
+  <ul>
+    <li>ツールバーの <strong>tana アイコン</strong> をクリックします。</li>
+    <li>ショートカット: Windows / Linux は <code>Alt + Shift + K</code>、macOS は <code>Control + Shift + K</code>（Firefox の「拡張機能のショートカットを管理」から変更できます）。</li>
+  </ul>
+
+  <h2>2. ボード（キャンバス）の基本操作</h2>
+  <p>左ペインのタブを右ペインのキャンバスへドラッグ＆ドロップすると、ブックマークタイルとして配置できます。</p>
+  <ul>
+    <li><strong>移動（パン）</strong>: 余白を左ドラッグ、または <code>Space + 左ドラッグ</code>。2 本指スクロールやマウスホイール（<code>Shift + ホイール</code> で横スクロール）にも対応しています。</li>
+    <li><strong>ズーム</strong>: <code>Ctrl + ホイール</code>、またはトラックパッドのピンチイン／ピンチアウト。</li>
+    <li><strong>ミニマップ</strong>: キャンバスにフォーカスがある状態で <code>M</code> キーで表示／非表示を切り替えられます。</li>
+    <li><strong>選択・矩形選択</strong>: クリックで選択、<code>Ctrl</code>（macOS は <code>Cmd</code>）+ クリックで追加／解除。右ドラッグで矩形選択できます（<code>Shift</code> で追加）。</li>
+    <li><strong>移動とスナップ</strong>: ドラッグで自由に配置。<code>Ctrl</code>（macOS は <code>Cmd</code>）を押しながらドラッグすると周囲のタイルにスナップします。矢印キーでの微調整も可能です。</li>
+    <li><strong>開く</strong>: ダブルクリック / <code>Enter</code> でアクティブタブ、中クリックまたは <code>Ctrl/Cmd + ダブルクリック</code> で背景タブ、<code>Shift + ダブルクリック</code> で新しいウィンドウで開きます。</li>
+    <li><strong>フォルダ</strong>: 右クリックメニューから「新しいフォルダ」を作成し、タイルをドラッグ＆ドロップで階層管理できます。名前変更は <code>F2</code> キーです。</li>
+  </ul>
+
+  <h2>3. Space と壁紙</h2>
+  <p>ボード上部のタブ帯（<strong>Space</strong>）で、仕事用・調べもの用など用途ごとに複数のキャンバスを切り替えられます。</p>
+  <ul>
+    <li><strong>追加・切り替え・並べ替え</strong>: 右端の <code>+</code> で追加。タブのドラッグ＆ドロップ、または <code>Ctrl/Cmd + Shift + ←/→</code> で並べ替えできます。</li>
+    <li><strong>名前変更・削除と復元</strong>: ダブルクリックまたは <code>F2</code> で名前変更。右クリックメニューから削除でき、誤って削除した Space は <code>+</code> ボタンの右クリックメニューから復元できます。</li>
+    <li><strong>壁紙とベール</strong>: 右クリックメニュー →「壁紙」から、Space ごとに同梱の壁紙や手元の画像を設定し、拡大・位置調整・ベール（薄幕）の濃さを調整できます。</li>
+  </ul>
+
+  <h2>4. 左ペイン（開いているタブ）とサイドバー</h2>
+  <ul>
+    <li>クリックで切り替え、中クリックまたは閉じるボタンで閉じます。<code>+</code> ボタンで新しいタブを開きます（<code>Ctrl/Cmd + クリック</code> または中クリックで背景に開く）。</li>
+    <li><code>Ctrl/Cmd + クリック</code>、<code>Shift + クリック</code>、余白ドラッグで複数選択できます。</li>
+    <li>左ペインにフォーカスして <code>/</code> を押すか文字を入力するとタブを検索できます。</li>
+    <li>Firefox のタブグループの折りたたみ／展開・名前変更に対応しています。サイドバー下部のピルドックからタブ構成のスナップショット保存・復元が可能です。</li>
+  </ul>
+
+  <h2>5. ウィジェットとメモ</h2>
+  <p>キャンバスの右クリックメニュー →「ウィジェット」から配置できます。</p>
+  <ul>
+    <li><strong>Web 検索</strong>: 好みの検索エンジンでボード上またはサイドバー上部から直接検索できます。</li>
+    <li><strong>横断検索</strong>: 開いているタブ・すべての Space のブックマーク・フォルダをまとめて検索して移動できます。</li>
+    <li><strong>フローティングメモ</strong>: 6 色のカラーオーラを選べる付箋メモ。自動保存と折りたたみ（シェード）に対応しています。</li>
+  </ul>
+
+  <h2>6. バックアップと Firefox ブックマーク書き出し</h2>
+  <p>設定パネル（右上の歯車アイコン）からデータの保護・移行を行えます。</p>
+  <ul>
+    <li><strong>JSON バックアップ</strong>: Space・ブックマーク・フォルダ・メモ・設定・カスタム壁紙を 1 つの JSON ファイルに書き出し、別 PC への移行や復元ができます。</li>
+    <li><strong>Firefox ブックマークへのエクスポート（非破壊追加マージ）</strong>: Firefox 標準の「その他のブックマーク」配下の <code>tana</code> フォルダへ書き出します。既存のブックマークやフォルダは一切削除・上書きせず、同名フォルダはマージ、同一 URL はスキップします。まっさらな状態から作り直したい場合は、Firefox 側の <code>tana</code> フォルダを削除またはリネームしてから再実行してください。</li>
+  </ul>
+
+  <h2>7. キーボードショートカット・操作一覧</h2>
+  <table>
+    <thead>
+      <tr><th>操作</th><th>Windows / Linux</th><th>macOS</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>ボードを開く</td><td><code>Alt + Shift + K</code></td><td><code>Control + Shift + K</code></td></tr>
+      <tr><td>複数選択（追加／解除）</td><td><code>Ctrl + クリック</code></td><td><code>Cmd + クリック</code></td></tr>
+      <tr><td>矩形選択（キャンバス）</td><td>右ドラッグ（<code>Shift</code> で追加）</td><td>右ドラッグ（<code>Shift</code> で追加）</td></tr>
+      <tr><td>矩形選択（左ペイン）</td><td>余白ドラッグ（<code>Ctrl</code> で追加）</td><td>余白ドラッグ（<code>Cmd</code> で追加）</td></tr>
+      <tr><td>元に戻す / やり直す</td><td><code>Ctrl + Z</code> / <code>Ctrl + Y</code></td><td><code>Cmd + Z</code> / <code>Cmd + Y</code></td></tr>
+      <tr><td>すべて選択</td><td><code>Ctrl + A</code></td><td><code>Cmd + A</code></td></tr>
+      <tr><td>背景タブで開く</td><td><code>Ctrl + ダブルクリック</code> / 中クリック</td><td><code>Cmd + ダブルクリック</code> / 中クリック</td></tr>
+      <tr><td>新しいウィンドウで開く</td><td><code>Shift + ダブルクリック</code></td><td><code>Shift + ダブルクリック</code></td></tr>
+      <tr><td>ズーム</td><td><code>Ctrl + ホイール</code> / ピンチ</td><td><code>Ctrl + ホイール</code> / ピンチ</td></tr>
+      <tr><td>ミニマップ切替</td><td><code>M</code></td><td><code>M</code></td></tr>
+      <tr><td>フォルダ／Space 名の変更</td><td><code>F2</code></td><td><code>F2</code></td></tr>
+      <tr><td>Space の並べ替え</td><td><code>Ctrl + Shift + ←/→</code></td><td><code>Cmd + Shift + ←/→</code></td></tr>
+      <tr><td>削除（選択中のタイル）</td><td><code>Delete</code> / <code>Backspace</code></td><td><code>Delete</code> / <code>Backspace</code></td></tr>
+      <tr><td>キャンセル / 選択解除</td><td><code>Esc</code></td><td><code>Esc</code></td></tr>
+    </tbody>
+  </table>
+
+  <h2>8. プライバシー</h2>
+  <div class="note">
+    tana のデータ（ブックマーク・メモ・壁紙・設定）はすべてブラウザのローカルストレージにのみ保存されます。外部サーバーへの送信やトラッキングは一切行いません。詳しくは <a href="./privacy.html">プライバシーポリシー</a> をご覧ください。
+  </div>
+</body>
+</html>
