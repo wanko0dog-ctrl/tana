@@ -14,6 +14,11 @@
     th, td { border: 1px solid #d0d7de; padding: 0.5rem 0.7rem; text-align: left; }
     th { background: #f6f8fa; }
     .note { background: #f6f8fa; border: 1px solid #d0d7de; border-radius: 6px; padding: 0.9rem 1.1rem; }
+    pre { background: #f6f8fa; border: 1px solid #d0d7de; border-radius: 6px; padding: 0.9rem 1rem; overflow-x: auto; font-size: 0.88em; line-height: 1.5; }
+    pre code { background: none; padding: 0; }
+    .guide-figure { margin: 1.2rem 0; }
+    .guide-figure img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid #d0d7de; display: block; }
+    .guide-figure figcaption { font-size: 0.88em; color: #57606a; margin-top: 0.4rem; }
   </style>
 </head>
 <body>
@@ -38,6 +43,10 @@
     <li>Click the <strong>tana</strong> icon on the Firefox toolbar.</li>
     <li>Keyboard shortcut: <code>Alt + Shift + K</code> on Windows / Linux, or <code>Control + Shift + K</code> on macOS (customizable via Firefox Add-ons Manager › Manage Extension Shortcuts).</li>
   </ul>
+  <figure class="guide-figure">
+    <img src="./images/board-overview.png" alt="tana board overview in dark theme" loading="lazy">
+    <figcaption>Board workspace with live open tabs on the left and Spaces, bookmarks, and search widgets on the right</figcaption>
+  </figure>
 
   <h2>2. Board (Canvas) Basics</h2>
   <p>Drag and drop any tab from the left pane onto the canvas to place it as a bookmark tile.</p>
@@ -50,6 +59,10 @@
     <li><strong>Open Tiles</strong>: Double-click / <code>Enter</code> for active tab; middle-click or <code>Ctrl/Cmd + double-click</code> for background tab; <code>Shift + double-click</code> for a new window.</li>
     <li><strong>Folders</strong>: Right-click the canvas › "New Folder", drag tiles into folders, double-click to open, and press <code>F2</code> to rename.</li>
   </ul>
+  <figure class="guide-figure">
+    <img src="./images/folder-overlay.png" alt="Expanded folder overlay on the canvas" loading="lazy">
+    <figcaption>Double-clicking a folder opens an overlay right on the canvas</figcaption>
+  </figure>
 
   <h2>3. Spaces &amp; Wallpapers</h2>
   <p>Use the top <strong>Space</strong> tab strip to switch between separate canvases for work, research, or personal projects.</p>
@@ -58,6 +71,10 @@
     <li><strong>Rename, Delete &amp; Restore</strong>: Double-click or press <code>F2</code> to rename. Right-click a tab to delete; right-click the <code>+</code> button to restore recently deleted Spaces.</li>
     <li><strong>Wallpapers &amp; Veil</strong>: Right-click the canvas › "Wallpaper" to pick a built-in or custom image per Space, with framing controls and an adjustable veil for readability.</li>
   </ul>
+  <figure class="guide-figure">
+    <img src="./images/wallpaper-picker.png" alt="Wallpaper picker" loading="lazy">
+    <figcaption>Choose built-in gradients or custom images per Space with adjustable filter strength</figcaption>
+  </figure>
 
   <h2>4. Left Pane (Open Tabs) &amp; Sidebar</h2>
   <ul>
@@ -66,6 +83,10 @@
     <li>Press <code>/</code> (or start typing) in the left pane to filter open tabs.</li>
     <li>Supports Firefox tab groups (collapse, expand, rename) and tab snapshots from the bottom pill dock.</li>
   </ul>
+  <figure class="guide-figure">
+    <img src="./images/sidebar-snapshots.png" alt="Sidebar and tab snapshots" loading="lazy">
+    <figcaption>Live tab list in the sidebar with saved tab snapshots from the bottom pill dock</figcaption>
+  </figure>
 
   <h2>5. Widgets &amp; Floating Notes</h2>
   <p>Right-click the canvas › "Widgets" to add tools directly to your board:</p>
@@ -74,6 +95,10 @@
     <li><strong>Cross-Search</strong>: Search across open tabs, all Spaces, bookmarks, and folders at once.</li>
     <li><strong>Floating Notes</strong>: Sticky notes with 6 color auras, auto-save, and shade (collapse) support.</li>
   </ul>
+  <figure class="guide-figure">
+    <img src="./images/widgets-memo.png" alt="Floating notes with color auras" loading="lazy">
+    <figcaption>Floating notes supporting 6 color auras and shade (collapse) mode</figcaption>
+  </figure>
 
   <h2>6. Backup &amp; Firefox Bookmark Export</h2>
   <p>Open the Settings panel (gear icon in the top-right) to protect or migrate your data:</p>
@@ -81,6 +106,10 @@
     <li><strong>JSON Backup</strong>: Export all Spaces, bookmarks, folders, notes, settings, and custom wallpapers into a single JSON file for backup or transfer to another PC.</li>
     <li><strong>Export to Firefox Bookmarks (Non-destructive Merge)</strong>: Exports your Spaces and folders into a <code>tana</code> folder under Firefox's "Other Bookmarks". Existing bookmarks and folders are never deleted or overwritten—matching folders are merged and duplicate URLs are skipped. To perform a clean export, delete or rename the <code>tana</code> folder in Firefox Bookmarks first.</li>
   </ul>
+  <figure class="guide-figure">
+    <img src="./images/theme-light.png" alt="Light theme and settings panel" loading="lazy">
+    <figcaption>Settings panel for Light / Dark / System themes, fonts, and backup options</figcaption>
+  </figure>
 
   <h2>7. Keyboard Shortcuts</h2>
   <table>
@@ -105,7 +134,67 @@
     </tbody>
   </table>
 
-  <h2>8. Privacy</h2>
+  <h2>8. Recommended Setup (Hide the Native Tab Bar with userChrome.css)</h2>
+  <p>When using the tana sidebar for tab management, you can optionally hide Firefox's top tab bar and the sidebar header for a cleaner workspace. Because extensions cannot modify Firefox's browser chrome, add the following CSS to your profile's <code>userChrome.css</code>:</p>
+  <ol>
+    <li>Open <code>about:config</code> and set <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> to <code>true</code>.</li>
+    <li>Open "Customize Toolbar" and uncheck "Title Bar" at the bottom-left so window controls appear on the address bar row.</li>
+    <li>Open your Profile Folder from <code>about:support</code> and append the CSS below to <code>chrome/userChrome.css</code> (keep any existing rules).</li>
+    <li>Restart Firefox. To revert, remove the added rules and restart.</li>
+  </ol>
+  <pre><code>/* Hide the tana sidebar header */
+#sidebar-box[sidebarcommand="tana_wanko0dog_github_io-sidebar-action"] #sidebar-panel-header {
+  display: none !important;
+}
+
+/* Smooth fade-out overlay when closing the sidebar */
+#tabbrowser-tabbox {
+  position: relative;
+}
+#tabbrowser-tabbox:not([sidebar-panel-open])::before {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 0;
+  width: 280px;
+  background: #232a36;
+  mask-image: linear-gradient(to right, #000 60%, transparent);
+  z-index: 1000;
+  pointer-events: none;
+  animation: tana-sidebar-close 600ms cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+@keyframes tana-sidebar-close {
+  from { opacity: 1; transform: translateX(0); }
+  to { opacity: 0; transform: translateX(-48px); }
+}
+
+/* Hide the native tab bar (Firefox 133+)
+   Source: https://github.com/MrOtherGuy/firefox-csshacks/tree/master/chrome/hide_tabs_toolbar_v2.css
+   License: Mozilla Public License v. 2.0 */
+#TabsToolbar:not([customizing]) {
+  visibility: collapse;
+}
+:root[sizemode="fullscreen"] #nav-bar &gt; .titlebar-buttonbox-container {
+  display: flex !important;
+}
+:root[customtitlebar] #toolbar-menubar:is([autohide=""], [autohide="true"]) ~ #nav-bar {
+  &gt; .titlebar-buttonbox-container {
+    display: flex !important;
+  }
+  :root[sizemode="normal"] &amp; {
+    &gt; .titlebar-spacer {
+      display: flex !important;
+    }
+  }
+  :root[sizemode="maximized"] &amp; {
+    &gt; .titlebar-spacer[type="post-tabs"] {
+      display: flex !important;
+    }
+  }
+}</code></pre>
+  <p>Note: Use the tab-bar hiding rules only when the tana sidebar is enabled (default). Firefox's built-in vertical tabs (<code>sidebar.verticalTabs</code>) and left-aligned window buttons on macOS are not covered by this snippet.</p>
+
+  <h2>9. Privacy</h2>
   <div class="note">
     All tana data (bookmarks, notes, wallpapers, and settings) is stored exclusively in your browser's local storage. No data is ever sent to external servers, and there is no analytics or tracking. See the <a href="./privacy.html">Privacy Policy</a> for details.
   </div>

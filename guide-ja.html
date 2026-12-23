@@ -14,6 +14,11 @@
     th, td { border: 1px solid #d0d7de; padding: 0.5rem 0.7rem; text-align: left; }
     th { background: #f6f8fa; }
     .note { background: #f6f8fa; border: 1px solid #d0d7de; border-radius: 6px; padding: 0.9rem 1.1rem; }
+    pre { background: #f6f8fa; border: 1px solid #d0d7de; border-radius: 6px; padding: 0.9rem 1rem; overflow-x: auto; font-size: 0.88em; line-height: 1.5; }
+    pre code { background: none; padding: 0; }
+    .guide-figure { margin: 1.2rem 0; }
+    .guide-figure img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid #d0d7de; display: block; }
+    .guide-figure figcaption { font-size: 0.88em; color: #57606a; margin-top: 0.4rem; }
   </style>
 </head>
 <body>
@@ -38,6 +43,10 @@
     <li>ツールバーの <strong>tana アイコン</strong> をクリックします。</li>
     <li>ショートカット: Windows / Linux は <code>Alt + Shift + K</code>、macOS は <code>Control + Shift + K</code>（Firefox の「拡張機能のショートカットを管理」から変更できます）。</li>
   </ul>
+  <figure class="guide-figure">
+    <img src="./images/board-overview.png" alt="tana ボード全体（ダークテーマ）" loading="lazy">
+    <figcaption>左ペイン（開いているタブ）と右ペイン（Space・ブックマーク・検索ウィジェット）の構成</figcaption>
+  </figure>
 
   <h2>2. ボード（キャンバス）の基本操作</h2>
   <p>左ペインのタブを右ペインのキャンバスへドラッグ＆ドロップすると、ブックマークタイルとして配置できます。</p>
@@ -50,6 +59,10 @@
     <li><strong>開く</strong>: ダブルクリック / <code>Enter</code> でアクティブタブ、中クリックまたは <code>Ctrl/Cmd + ダブルクリック</code> で背景タブ、<code>Shift + ダブルクリック</code> で新しいウィンドウで開きます。</li>
     <li><strong>フォルダ</strong>: 右クリックメニューから「新しいフォルダ」を作成し、タイルをドラッグ＆ドロップで階層管理できます。名前変更は <code>F2</code> キーです。</li>
   </ul>
+  <figure class="guide-figure">
+    <img src="./images/folder-overlay.png" alt="フォルダオーバーレイの展開" loading="lazy">
+    <figcaption>フォルダをダブルクリックするとキャンバス上にオーバーレイで展開されます</figcaption>
+  </figure>
 
   <h2>3. Space と壁紙</h2>
   <p>ボード上部のタブ帯（<strong>Space</strong>）で、仕事用・調べもの用など用途ごとに複数のキャンバスを切り替えられます。</p>
@@ -58,6 +71,10 @@
     <li><strong>名前変更・削除と復元</strong>: ダブルクリックまたは <code>F2</code> で名前変更。右クリックメニューから削除でき、誤って削除した Space は <code>+</code> ボタンの右クリックメニューから復元できます。</li>
     <li><strong>壁紙とベール</strong>: 右クリックメニュー →「壁紙」から、Space ごとに同梱の壁紙や手元の画像を設定し、拡大・位置調整・ベール（薄幕）の濃さを調整できます。</li>
   </ul>
+  <figure class="guide-figure">
+    <img src="./images/wallpaper-picker.png" alt="壁紙ピッカー" loading="lazy">
+    <figcaption>Space ごとに同梱壁紙や手元の画像を選び、フィルターの濃さを調整できます</figcaption>
+  </figure>
 
   <h2>4. 左ペイン（開いているタブ）とサイドバー</h2>
   <ul>
@@ -66,6 +83,10 @@
     <li>左ペインにフォーカスして <code>/</code> を押すか文字を入力するとタブを検索できます。</li>
     <li>Firefox のタブグループの折りたたみ／展開・名前変更に対応しています。サイドバー下部のピルドックからタブ構成のスナップショット保存・復元が可能です。</li>
   </ul>
+  <figure class="guide-figure">
+    <img src="./images/sidebar-snapshots.png" alt="サイドバーとスナップショット" loading="lazy">
+    <figcaption>サイドバーのタブ一覧と、下部のピルドックから開けるスナップショット一覧</figcaption>
+  </figure>
 
   <h2>5. ウィジェットとメモ</h2>
   <p>キャンバスの右クリックメニュー →「ウィジェット」から配置できます。</p>
@@ -74,6 +95,10 @@
     <li><strong>横断検索</strong>: 開いているタブ・すべての Space のブックマーク・フォルダをまとめて検索して移動できます。</li>
     <li><strong>フローティングメモ</strong>: 6 色のカラーオーラを選べる付箋メモ。自動保存と折りたたみ（シェード）に対応しています。</li>
   </ul>
+  <figure class="guide-figure">
+    <img src="./images/widgets-memo.png" alt="フローティングメモとカラーオーラ" loading="lazy">
+    <figcaption>6 色のカラーオーラと折りたたみ（シェード）に対応したフローティングメモ</figcaption>
+  </figure>
 
   <h2>6. バックアップと Firefox ブックマーク書き出し</h2>
   <p>設定パネル（右上の歯車アイコン）からデータの保護・移行を行えます。</p>
@@ -81,6 +106,10 @@
     <li><strong>JSON バックアップ</strong>: Space・ブックマーク・フォルダ・メモ・設定・カスタム壁紙を 1 つの JSON ファイルに書き出し、別 PC への移行や復元ができます。</li>
     <li><strong>Firefox ブックマークへのエクスポート（非破壊追加マージ）</strong>: Firefox 標準の「その他のブックマーク」配下の <code>tana</code> フォルダへ書き出します。既存のブックマークやフォルダは一切削除・上書きせず、同名フォルダはマージ、同一 URL はスキップします。まっさらな状態から作り直したい場合は、Firefox 側の <code>tana</code> フォルダを削除またはリネームしてから再実行してください。</li>
   </ul>
+  <figure class="guide-figure">
+    <img src="./images/theme-light.png" alt="ライトテーマと設定パネル" loading="lazy">
+    <figcaption>ライト／ダーク／システム連動のテーマ切替やフォント・バックアップをまとめて管理できる設定パネル</figcaption>
+  </figure>
 
   <h2>7. キーボードショートカット・操作一覧</h2>
   <table>
@@ -105,7 +134,67 @@
     </tbody>
   </table>
 
-  <h2>8. プライバシー</h2>
+  <h2>8. 推奨設定（userChrome.css で標準タブバーを隠す）</h2>
+  <p>tana のサイドバーでタブを管理する場合、Firefox 標準の上部タブバーとサイドバー見出しを隠すと画面を広く使えます。拡張機能からは Firefox 本体の UI を変更できないため、任意でプロファイルの <code>userChrome.css</code> に以下を追加してください。</p>
+  <ol>
+    <li>アドレスバーで <code>about:config</code> を開き、<code>toolkit.legacyUserProfileCustomizations.stylesheets</code> を <code>true</code> にします。</li>
+    <li>「ツールバーをカスタマイズ」の左下にある「タイトルバー」のチェックを外します（タブバーを隠したとき、ウィンドウ操作ボタンがアドレスバーの段に出るようにするため）。</li>
+    <li><code>about:support</code> の「プロファイルフォルダー」を開き、<code>chrome/userChrome.css</code> に下の CSS を書き足します（既存の記述は消さないでください）。</li>
+    <li>Firefox を再起動します。元に戻すときは書き足した部分を消して再起動します。</li>
+  </ol>
+  <pre><code>/* tana サイドバーの見出し（タイトルと閉じるボタン）を隠す */
+#sidebar-box[sidebarcommand="tana_wanko0dog_github_io-sidebar-action"] #sidebar-panel-header {
+  display: none !important;
+}
+
+/* サイドバーを閉じたときのフェード演出 */
+#tabbrowser-tabbox {
+  position: relative;
+}
+#tabbrowser-tabbox:not([sidebar-panel-open])::before {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 0;
+  width: 280px;
+  background: #232a36;
+  mask-image: linear-gradient(to right, #000 60%, transparent);
+  z-index: 1000;
+  pointer-events: none;
+  animation: tana-sidebar-close 600ms cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+@keyframes tana-sidebar-close {
+  from { opacity: 1; transform: translateX(0); }
+  to { opacity: 0; transform: translateX(-48px); }
+}
+
+/* 標準のタブバーを隠す（Firefox 133 以降）
+   Source: https://github.com/MrOtherGuy/firefox-csshacks/tree/master/chrome/hide_tabs_toolbar_v2.css
+   License: Mozilla Public License v. 2.0 */
+#TabsToolbar:not([customizing]) {
+  visibility: collapse;
+}
+:root[sizemode="fullscreen"] #nav-bar &gt; .titlebar-buttonbox-container {
+  display: flex !important;
+}
+:root[customtitlebar] #toolbar-menubar:is([autohide=""], [autohide="true"]) ~ #nav-bar {
+  &gt; .titlebar-buttonbox-container {
+    display: flex !important;
+  }
+  :root[sizemode="normal"] &amp; {
+    &gt; .titlebar-spacer {
+      display: flex !important;
+    }
+  }
+  :root[sizemode="maximized"] &amp; {
+    &gt; .titlebar-spacer[type="post-tabs"] {
+      display: flex !important;
+    }
+  }
+}</code></pre>
+  <p>※ 標準タブバーを隠す設定は、tana のサイドバーを有効にしている場合（既定）にお使いください。Firefox 標準の縦タブ（<code>sidebar.verticalTabs</code>）や macOS の左配置ウィンドウボタンには未対応です。</p>
+
+  <h2>9. プライバシー</h2>
   <div class="note">
     tana のデータ（ブックマーク・メモ・壁紙・設定）はすべてブラウザのローカルストレージにのみ保存されます。外部サーバーへの送信やトラッキングは一切行いません。詳しくは <a href="./privacy.html">プライバシーポリシー</a> をご覧ください。
   </div>
