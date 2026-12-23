@@ -1,13 +1,15 @@
-# site-tana（TANA 公開ページの原本）
+# tana
 
-Firefox 拡張機能「tana（TANA）」の GitHub Pages 公開用静的ページの原本。ソースコードは置かず、公開ページと Issues（フィードバック受付）専用とする。
+A Firefox extension that organizes open tabs, bookmarks, folders, and notes on a visual board and sidebar. Runs 100% locally with zero data collection.
 
-## 公開手順（GitHub Pages・無料）
-1. GitHub でパブリックリポジトリ `wanko0dog-ctrl/tana` を作成する。
-2. 以下のファイルをそのリポジトリの `main` ブランチ（ルート）に置く。
-   - `index.html`（トップ・AMO ホームページ / 拡張機能内ヘルプ遷移先）
-   - `guide-ja.html` / `guide-en.html`（日本語・英語 ユーザーガイド）
-   - `privacy.html`（プライバシーポリシー）
-   - `feedback.html`（フィードバック・不具合報告案内）
-3. リポジトリの **Settings › Pages** で、Source を `Deploy from a branch`、Branch を `main` / `/ (root)` にして保存する。
-4. `https://wanko0dog-ctrl.github.io/tana/` と各ページが表示されることを確認する。
+開いているタブ・ブックマーク・フォルダ・メモを、デスクトップ風のボードとサイドバーで快適に整理できる Firefox 拡張機能です。完全ローカル動作でデータ収集は一切行いません。
+
+## Links / リンク
+
+- **Website & User Guide / 公式サイト・ユーザーガイド**: https://wanko0dog-ctrl.github.io/tana/
+- **Privacy Policy / プライバシーポリシー**: https://wanko0dog-ctrl.github.io/tana/privacy.html
+- **Feedback & Bug Reports / フィードバック・不具合報告**: [GitHub Issues](https://github.com/wanko0dog-ctrl/tana/issues)
+
+## About this repository / このリポジトリについて
+
+This repository hosts the public documentation site (GitHub Pages) and issue tracker for **tana**. The source code of the extension is not publicly distributed here.
